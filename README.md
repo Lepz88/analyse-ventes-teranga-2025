@@ -47,7 +47,7 @@ une forte rentabilité. Le suivi doit donc combiner CA, marge et taux d’attein
 
 ## Aperçu du dashboard
 
-![Dashboard Teranga](Dashboard.png)
+![Dashboard Teranga](Dashboard.png.png)
 
 ## Contenu du dépôt
 
